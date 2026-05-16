@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "name_ar": "الم",
+    "name_en": "Alif Lam Mim",
+    "start_page": 1,
+    "start_surah": 1,
+    "start_verse": 1
+  },
+  {
+    "id": 2,
+    "name_ar": "سيقول",
+    "name_en": "Sayaqul",
+    "start_page": 22,
+    "start_surah": 2,
+    "start_verse": 142
+  },
+  {
+    "id": 3,
+    "name_ar": "تلك الرسل",
+    "name_en": "Tilkal Rusul",
+    "start_page": 42,
+    "start_surah": 2,
+    "start_verse": 253
+  },
+  {
+    "id": 4,
+    "name_ar": "لن تنالوا",
+    "name_en": "Lan Tanaloo",
+    "start_page": 62,
+    "start_surah": 3,
+    "start_verse": 93
+  },
+  {
+    "id": 5,
+    "name_ar": "والمحصنات",
+    "name_en": "Wal Muhsanat",
+    "start_page": 82,
+    "start_surah": 4,
+    "start_verse": 24
+  },
+  {
+    "id": 6,
+    "name_ar": "لا يحب الله",
+    "name_en": "La Yuhibbullah",
+    "start_page": 102,
+    "start_surah": 4,
+    "start_verse": 148
+  },
+  {
+    "id": 7,
+    "name_ar": "وإذا سمعوا",
+    "name_en": "Wa Iza Sami'u",
+    "start_page": 122,
+    "start_surah": 5,
+    "start_verse": 82
+  },
+  {
+    "id": 8,
+    "name_ar": "ولو أننا",
+    "name_en": "Wa Lau Annana",
+    "start_page": 142,
+    "start_surah": 6,
+    "start_verse": 111
+  },
+  {
+    "id": 9,
+    "name_ar": "قال الملأ",
+    "name_en": "Qalal Mala'u",
+    "start_page": 162,
+    "start_surah": 7,
+    "start_verse": 88
+  },
+  {
+    "id": 10,
+    "name_ar": "واعلموا",
+    "name_en": "Wa A'lamu",
+    "start_page": 182,
+    "start_surah": 8,
+    "start_verse": 41
+  },
+  {
+    "id": 11,
+    "name_ar": "يعتذرون",
+    "name_en": "Ya'tadhirun",
+    "start_page": 202,
+    "start_surah": 9,
+    "start_verse": 94
+  },
+  {
+    "id": 12,
+    "name_ar": "وما من دابة",
+    "name_en": "Wa Ma Min Dabbah",
+    "start_page": 222,
+    "start_surah": 11,
+    "start_verse": 6
+  },
+  {
+    "id": 13,
+    "name_ar": "وما أبرئ نفسي",
+    "name_en": "Wa Ma Ubarri'u",
+    "start_page": 242,
+    "start_surah": 12,
+    "start_verse": 53
+  },
+  {
+    "id": 14,
+    "name_ar": "ربما",
+    "name_en": "Rubama",
+    "start_page": 262,
+    "start_surah": 15,
+    "start_verse": 1
+  },
+  {
+    "id": 15,
+    "name_ar": "سبحان الذي",
+    "name_en": "Subhanallazi",
+    "start_page": 282,
+    "start_surah": 17,
+    "start_verse": 1
+  },
+  {
+    "id": 16,
+    "name_ar": "قال ألم أقل",
+    "name_en": "Qal Alam Aqul",
+    "start_page": 302,
+    "start_surah": 18,
+    "start_verse": 75
+  },
+  {
+    "id": 17,
+    "name_ar": "اقترب للناس",
+    "name_en": "Iqtaraba Linnasi",
+    "start_page": 322,
+    "start_surah": 21,
+    "start_verse": 1
+  },
+  {
+    "id": 18,
+    "name_ar": "قد أفلح",
+    "name_en": "Qad Aflaha",
+    "start_page": 342,
+    "start_surah": 23,
+    "start_verse": 1
+  },
+  {
+    "id": 19,
+    "name_ar": "وقال الذين",
+    "name_en": "Wa Qalallazina",
+    "start_page": 362,
+    "start_surah": 25,
+    "start_verse": 21
+  },
+  {
+    "id": 20,
+    "name_ar": "أمن خلق",
+    "name_en": "Amman Khalaqa",
+    "start_page": 382,
+    "start_surah": 27,
+    "start_verse": 56
+  },
+  {
+    "id": 21,
+    "name_ar": "اتل ما أوحي",
+    "name_en": "Utlu Ma Uhiya",
+    "start_page": 402,
+    "start_surah": 29,
+    "start_verse": 46
+  },
+  {
+    "id": 22,
+    "name_ar": "ومن يقنت",
+    "name_en": "Wa Man Yaqnut",
+    "start_page": 422,
+    "start_surah": 33,
+    "start_verse": 31
+  },
+  {
+    "id": 23,
+    "name_ar": "وما لي",
+    "name_en": "Wa Mali",
+    "start_page": 442,
+    "start_surah": 36,
+    "start_verse": 22
+  },
+  {
+    "id": 24,
+    "name_ar": "فمن أظلم",
+    "name_en": "Faman Azlamu",
+    "start_page": 462,
+    "start_surah": 39,
+    "start_verse": 32
+  },
+  {
+    "id": 25,
+    "name_ar": "إليه يرد",
+    "name_en": "Ilayhi Yuraddu",
+    "start_page": 482,
+    "start_surah": 41,
+    "start_verse": 47
+  },
+  {
+    "id": 26,
+    "name_ar": "حم",
+    "name_en": "Ha Mim",
+    "start_page": 502,
+    "start_surah": 46,
+    "start_verse": 1
+  },
+  {
+    "id": 27,
+    "name_ar": "قال فما خطبكم",
+    "name_en": "Qala Fama Khatbukum",
+    "start_page": 522,
+    "start_surah": 51,
+    "start_verse": 31
+  },
+  {
+    "id": 28,
+    "name_ar": "قد سمع الله",
+    "name_en": "Qad Sami Allahu",
+    "start_page": 542,
+    "start_surah": 58,
+    "start_verse": 1
+  },
+  {
+    "id": 29,
+    "name_ar": "تبارك الذي",
+    "name_en": "Tabarakallazi",
+    "start_page": 562,
+    "start_surah": 67,
+    "start_verse": 1
+  },
+  {
+    "id": 30,
+    "name_ar": "عم",
+    "name_en": "Amma",
+    "start_page": 586,
+    "start_surah": 78,
+    "start_verse": 1
+  }
+]

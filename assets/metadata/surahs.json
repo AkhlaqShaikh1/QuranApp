@@ -1,0 +1,1142 @@
+[
+  {
+    "id": 1,
+    "name_ar": "الفاتحة",
+    "name_en": "Al-Fatihah",
+    "name_translation": "The Opening",
+    "verses": 7,
+    "start_page": 1,
+    "revelation_type": "meccan",
+    "juz": 1
+  },
+  {
+    "id": 2,
+    "name_ar": "البقرة",
+    "name_en": "Al-Baqarah",
+    "name_translation": "The Cow",
+    "verses": 286,
+    "start_page": 2,
+    "revelation_type": "medinan",
+    "juz": 1
+  },
+  {
+    "id": 3,
+    "name_ar": "آل عمران",
+    "name_en": "Aal-E-Imran",
+    "name_translation": "The Family of Imran",
+    "verses": 200,
+    "start_page": 50,
+    "revelation_type": "medinan",
+    "juz": 3
+  },
+  {
+    "id": 4,
+    "name_ar": "النساء",
+    "name_en": "An-Nisa",
+    "name_translation": "The Women",
+    "verses": 176,
+    "start_page": 77,
+    "revelation_type": "medinan",
+    "juz": 4
+  },
+  {
+    "id": 5,
+    "name_ar": "المائدة",
+    "name_en": "Al-Ma'idah",
+    "name_translation": "The Table Spread",
+    "verses": 120,
+    "start_page": 106,
+    "revelation_type": "medinan",
+    "juz": 6
+  },
+  {
+    "id": 6,
+    "name_ar": "الأنعام",
+    "name_en": "Al-An'am",
+    "name_translation": "The Cattle",
+    "verses": 165,
+    "start_page": 128,
+    "revelation_type": "meccan",
+    "juz": 7
+  },
+  {
+    "id": 7,
+    "name_ar": "الأعراف",
+    "name_en": "Al-A'raf",
+    "name_translation": "The Heights",
+    "verses": 206,
+    "start_page": 151,
+    "revelation_type": "meccan",
+    "juz": 8
+  },
+  {
+    "id": 8,
+    "name_ar": "الأنفال",
+    "name_en": "Al-Anfal",
+    "name_translation": "The Spoils of War",
+    "verses": 75,
+    "start_page": 182,
+    "revelation_type": "medinan",
+    "juz": 9
+  },
+  {
+    "id": 9,
+    "name_ar": "التوبة",
+    "name_en": "At-Tawbah",
+    "name_translation": "The Repentance",
+    "verses": 129,
+    "start_page": 187,
+    "revelation_type": "medinan",
+    "juz": 10
+  },
+  {
+    "id": 10,
+    "name_ar": "يونس",
+    "name_en": "Yunus",
+    "name_translation": "Jonah",
+    "verses": 109,
+    "start_page": 208,
+    "revelation_type": "meccan",
+    "juz": 11
+  },
+  {
+    "id": 11,
+    "name_ar": "هود",
+    "name_en": "Hud",
+    "name_translation": "Hud",
+    "verses": 123,
+    "start_page": 221,
+    "revelation_type": "meccan",
+    "juz": 11
+  },
+  {
+    "id": 12,
+    "name_ar": "يوسف",
+    "name_en": "Yusuf",
+    "name_translation": "Joseph",
+    "verses": 111,
+    "start_page": 235,
+    "revelation_type": "meccan",
+    "juz": 12
+  },
+  {
+    "id": 13,
+    "name_ar": "الرعد",
+    "name_en": "Ar-Ra'd",
+    "name_translation": "The Thunder",
+    "verses": 43,
+    "start_page": 249,
+    "revelation_type": "medinan",
+    "juz": 13
+  },
+  {
+    "id": 14,
+    "name_ar": "إبراهيم",
+    "name_en": "Ibrahim",
+    "name_translation": "Abraham",
+    "verses": 52,
+    "start_page": 255,
+    "revelation_type": "meccan",
+    "juz": 13
+  },
+  {
+    "id": 15,
+    "name_ar": "الحجر",
+    "name_en": "Al-Hijr",
+    "name_translation": "The Rocky Tract",
+    "verses": 99,
+    "start_page": 261,
+    "revelation_type": "meccan",
+    "juz": 14
+  },
+  {
+    "id": 16,
+    "name_ar": "النحل",
+    "name_en": "An-Nahl",
+    "name_translation": "The Bee",
+    "verses": 128,
+    "start_page": 267,
+    "revelation_type": "meccan",
+    "juz": 14
+  },
+  {
+    "id": 17,
+    "name_ar": "الإسراء",
+    "name_en": "Al-Isra",
+    "name_translation": "The Night Journey",
+    "verses": 111,
+    "start_page": 282,
+    "revelation_type": "meccan",
+    "juz": 15
+  },
+  {
+    "id": 18,
+    "name_ar": "الكهف",
+    "name_en": "Al-Kahf",
+    "name_translation": "The Cave",
+    "verses": 110,
+    "start_page": 293,
+    "revelation_type": "meccan",
+    "juz": 15
+  },
+  {
+    "id": 19,
+    "name_ar": "مريم",
+    "name_en": "Maryam",
+    "name_translation": "Mary",
+    "verses": 98,
+    "start_page": 305,
+    "revelation_type": "meccan",
+    "juz": 16
+  },
+  {
+    "id": 20,
+    "name_ar": "طه",
+    "name_en": "Ta-Ha",
+    "name_translation": "Ta-Ha",
+    "verses": 135,
+    "start_page": 312,
+    "revelation_type": "meccan",
+    "juz": 16
+  },
+  {
+    "id": 21,
+    "name_ar": "الأنبياء",
+    "name_en": "Al-Anbiya",
+    "name_translation": "The Prophets",
+    "verses": 112,
+    "start_page": 322,
+    "revelation_type": "meccan",
+    "juz": 17
+  },
+  {
+    "id": 22,
+    "name_ar": "الحج",
+    "name_en": "Al-Hajj",
+    "name_translation": "The Pilgrimage",
+    "verses": 78,
+    "start_page": 331,
+    "revelation_type": "medinan",
+    "juz": 17
+  },
+  {
+    "id": 23,
+    "name_ar": "المؤمنون",
+    "name_en": "Al-Mu'minun",
+    "name_translation": "The Believers",
+    "verses": 118,
+    "start_page": 342,
+    "revelation_type": "meccan",
+    "juz": 18
+  },
+  {
+    "id": 24,
+    "name_ar": "النور",
+    "name_en": "An-Nur",
+    "name_translation": "The Light",
+    "verses": 64,
+    "start_page": 350,
+    "revelation_type": "medinan",
+    "juz": 18
+  },
+  {
+    "id": 25,
+    "name_ar": "الفرقان",
+    "name_en": "Al-Furqan",
+    "name_translation": "The Criterion",
+    "verses": 77,
+    "start_page": 359,
+    "revelation_type": "meccan",
+    "juz": 18
+  },
+  {
+    "id": 26,
+    "name_ar": "الشعراء",
+    "name_en": "Ash-Shu'ara",
+    "name_translation": "The Poets",
+    "verses": 227,
+    "start_page": 366,
+    "revelation_type": "meccan",
+    "juz": 19
+  },
+  {
+    "id": 27,
+    "name_ar": "النمل",
+    "name_en": "An-Naml",
+    "name_translation": "The Ants",
+    "verses": 93,
+    "start_page": 376,
+    "revelation_type": "meccan",
+    "juz": 19
+  },
+  {
+    "id": 28,
+    "name_ar": "القصص",
+    "name_en": "Al-Qasas",
+    "name_translation": "The Stories",
+    "verses": 88,
+    "start_page": 385,
+    "revelation_type": "meccan",
+    "juz": 20
+  },
+  {
+    "id": 29,
+    "name_ar": "العنكبوت",
+    "name_en": "Al-Ankabut",
+    "name_translation": "The Spider",
+    "verses": 69,
+    "start_page": 396,
+    "revelation_type": "meccan",
+    "juz": 20
+  },
+  {
+    "id": 30,
+    "name_ar": "الروم",
+    "name_en": "Ar-Rum",
+    "name_translation": "The Romans",
+    "verses": 60,
+    "start_page": 404,
+    "revelation_type": "meccan",
+    "juz": 21
+  },
+  {
+    "id": 31,
+    "name_ar": "لقمان",
+    "name_en": "Luqman",
+    "name_translation": "Luqman",
+    "verses": 34,
+    "start_page": 411,
+    "revelation_type": "meccan",
+    "juz": 21
+  },
+  {
+    "id": 32,
+    "name_ar": "السجدة",
+    "name_en": "As-Sajdah",
+    "name_translation": "The Prostration",
+    "verses": 30,
+    "start_page": 415,
+    "revelation_type": "meccan",
+    "juz": 21
+  },
+  {
+    "id": 33,
+    "name_ar": "الأحزاب",
+    "name_en": "Al-Ahzab",
+    "name_translation": "The Combined Forces",
+    "verses": 73,
+    "start_page": 418,
+    "revelation_type": "medinan",
+    "juz": 21
+  },
+  {
+    "id": 34,
+    "name_ar": "سبأ",
+    "name_en": "Saba",
+    "name_translation": "Sheba",
+    "verses": 54,
+    "start_page": 428,
+    "revelation_type": "meccan",
+    "juz": 22
+  },
+  {
+    "id": 35,
+    "name_ar": "فاطر",
+    "name_en": "Fatir",
+    "name_translation": "The Originator",
+    "verses": 45,
+    "start_page": 434,
+    "revelation_type": "meccan",
+    "juz": 22
+  },
+  {
+    "id": 36,
+    "name_ar": "يس",
+    "name_en": "Ya-Sin",
+    "name_translation": "Ya-Sin",
+    "verses": 83,
+    "start_page": 440,
+    "revelation_type": "meccan",
+    "juz": 22
+  },
+  {
+    "id": 37,
+    "name_ar": "الصافات",
+    "name_en": "As-Saffat",
+    "name_translation": "Those Ranged in Ranks",
+    "verses": 182,
+    "start_page": 446,
+    "revelation_type": "meccan",
+    "juz": 23
+  },
+  {
+    "id": 38,
+    "name_ar": "ص",
+    "name_en": "Sad",
+    "name_translation": "Sad",
+    "verses": 88,
+    "start_page": 452,
+    "revelation_type": "meccan",
+    "juz": 23
+  },
+  {
+    "id": 39,
+    "name_ar": "الزمر",
+    "name_en": "Az-Zumar",
+    "name_translation": "The Groups",
+    "verses": 75,
+    "start_page": 458,
+    "revelation_type": "meccan",
+    "juz": 23
+  },
+  {
+    "id": 40,
+    "name_ar": "غافر",
+    "name_en": "Ghafir",
+    "name_translation": "The Forgiver",
+    "verses": 85,
+    "start_page": 467,
+    "revelation_type": "meccan",
+    "juz": 24
+  },
+  {
+    "id": 41,
+    "name_ar": "فصلت",
+    "name_en": "Fussilat",
+    "name_translation": "Explained in Detail",
+    "verses": 54,
+    "start_page": 477,
+    "revelation_type": "meccan",
+    "juz": 24
+  },
+  {
+    "id": 42,
+    "name_ar": "الشورى",
+    "name_en": "Ash-Shura",
+    "name_translation": "The Consultation",
+    "verses": 53,
+    "start_page": 483,
+    "revelation_type": "meccan",
+    "juz": 25
+  },
+  {
+    "id": 43,
+    "name_ar": "الزخرف",
+    "name_en": "Az-Zukhruf",
+    "name_translation": "The Gold Adornments",
+    "verses": 89,
+    "start_page": 489,
+    "revelation_type": "meccan",
+    "juz": 25
+  },
+  {
+    "id": 44,
+    "name_ar": "الدخان",
+    "name_en": "Ad-Dukhan",
+    "name_translation": "The Smoke",
+    "verses": 59,
+    "start_page": 495,
+    "revelation_type": "meccan",
+    "juz": 25
+  },
+  {
+    "id": 45,
+    "name_ar": "الجاثية",
+    "name_en": "Al-Jathiyah",
+    "name_translation": "The Kneeling",
+    "verses": 37,
+    "start_page": 498,
+    "revelation_type": "meccan",
+    "juz": 25
+  },
+  {
+    "id": 46,
+    "name_ar": "الأحقاف",
+    "name_en": "Al-Ahqaf",
+    "name_translation": "The Curved Sand-hills",
+    "verses": 35,
+    "start_page": 502,
+    "revelation_type": "meccan",
+    "juz": 26
+  },
+  {
+    "id": 47,
+    "name_ar": "محمد",
+    "name_en": "Muhammad",
+    "name_translation": "Muhammad",
+    "verses": 38,
+    "start_page": 506,
+    "revelation_type": "medinan",
+    "juz": 26
+  },
+  {
+    "id": 48,
+    "name_ar": "الفتح",
+    "name_en": "Al-Fath",
+    "name_translation": "The Victory",
+    "verses": 29,
+    "start_page": 510,
+    "revelation_type": "medinan",
+    "juz": 26
+  },
+  {
+    "id": 49,
+    "name_ar": "الحجرات",
+    "name_en": "Al-Hujurat",
+    "name_translation": "The Rooms",
+    "verses": 18,
+    "start_page": 515,
+    "revelation_type": "medinan",
+    "juz": 26
+  },
+  {
+    "id": 50,
+    "name_ar": "ق",
+    "name_en": "Qaf",
+    "name_translation": "Qaf",
+    "verses": 45,
+    "start_page": 518,
+    "revelation_type": "meccan",
+    "juz": 26
+  },
+  {
+    "id": 51,
+    "name_ar": "الذاريات",
+    "name_en": "Adh-Dhariyat",
+    "name_translation": "The Scattering Winds",
+    "verses": 60,
+    "start_page": 520,
+    "revelation_type": "meccan",
+    "juz": 26
+  },
+  {
+    "id": 52,
+    "name_ar": "الطور",
+    "name_en": "At-Tur",
+    "name_translation": "The Mount",
+    "verses": 49,
+    "start_page": 523,
+    "revelation_type": "meccan",
+    "juz": 27
+  },
+  {
+    "id": 53,
+    "name_ar": "النجم",
+    "name_en": "An-Najm",
+    "name_translation": "The Star",
+    "verses": 62,
+    "start_page": 526,
+    "revelation_type": "meccan",
+    "juz": 27
+  },
+  {
+    "id": 54,
+    "name_ar": "القمر",
+    "name_en": "Al-Qamar",
+    "name_translation": "The Moon",
+    "verses": 55,
+    "start_page": 528,
+    "revelation_type": "meccan",
+    "juz": 27
+  },
+  {
+    "id": 55,
+    "name_ar": "الرحمن",
+    "name_en": "Ar-Rahman",
+    "name_translation": "The Most Merciful",
+    "verses": 78,
+    "start_page": 531,
+    "revelation_type": "medinan",
+    "juz": 27
+  },
+  {
+    "id": 56,
+    "name_ar": "الواقعة",
+    "name_en": "Al-Waqi'ah",
+    "name_translation": "The Inevitable Event",
+    "verses": 96,
+    "start_page": 534,
+    "revelation_type": "meccan",
+    "juz": 27
+  },
+  {
+    "id": 57,
+    "name_ar": "الحديد",
+    "name_en": "Al-Hadid",
+    "name_translation": "The Iron",
+    "verses": 29,
+    "start_page": 537,
+    "revelation_type": "medinan",
+    "juz": 27
+  },
+  {
+    "id": 58,
+    "name_ar": "المجادلة",
+    "name_en": "Al-Mujadilah",
+    "name_translation": "The Pleading Woman",
+    "verses": 22,
+    "start_page": 542,
+    "revelation_type": "medinan",
+    "juz": 28
+  },
+  {
+    "id": 59,
+    "name_ar": "الحشر",
+    "name_en": "Al-Hashr",
+    "name_translation": "The Exile",
+    "verses": 24,
+    "start_page": 545,
+    "revelation_type": "medinan",
+    "juz": 28
+  },
+  {
+    "id": 60,
+    "name_ar": "الممتحنة",
+    "name_en": "Al-Mumtahanah",
+    "name_translation": "The Woman to be Examined",
+    "verses": 13,
+    "start_page": 549,
+    "revelation_type": "medinan",
+    "juz": 28
+  },
+  {
+    "id": 61,
+    "name_ar": "الصف",
+    "name_en": "As-Saff",
+    "name_translation": "The Ranks",
+    "verses": 14,
+    "start_page": 551,
+    "revelation_type": "medinan",
+    "juz": 28
+  },
+  {
+    "id": 62,
+    "name_ar": "الجمعة",
+    "name_en": "Al-Jumu'ah",
+    "name_translation": "Friday",
+    "verses": 11,
+    "start_page": 553,
+    "revelation_type": "medinan",
+    "juz": 28
+  },
+  {
+    "id": 63,
+    "name_ar": "المنافقون",
+    "name_en": "Al-Munafiqun",
+    "name_translation": "The Hypocrites",
+    "verses": 11,
+    "start_page": 555,
+    "revelation_type": "medinan",
+    "juz": 28
+  },
+  {
+    "id": 64,
+    "name_ar": "التغابن",
+    "name_en": "At-Taghabun",
+    "name_translation": "The Mutual Disillusion",
+    "verses": 18,
+    "start_page": 557,
+    "revelation_type": "medinan",
+    "juz": 28
+  },
+  {
+    "id": 65,
+    "name_ar": "الطلاق",
+    "name_en": "At-Talaq",
+    "name_translation": "The Divorce",
+    "verses": 12,
+    "start_page": 558,
+    "revelation_type": "medinan",
+    "juz": 28
+  },
+  {
+    "id": 66,
+    "name_ar": "التحريم",
+    "name_en": "At-Tahrim",
+    "name_translation": "The Prohibition",
+    "verses": 12,
+    "start_page": 560,
+    "revelation_type": "medinan",
+    "juz": 28
+  },
+  {
+    "id": 67,
+    "name_ar": "الملك",
+    "name_en": "Al-Mulk",
+    "name_translation": "The Sovereignty",
+    "verses": 30,
+    "start_page": 562,
+    "revelation_type": "meccan",
+    "juz": 29
+  },
+  {
+    "id": 68,
+    "name_ar": "القلم",
+    "name_en": "Al-Qalam",
+    "name_translation": "The Pen",
+    "verses": 52,
+    "start_page": 564,
+    "revelation_type": "meccan",
+    "juz": 29
+  },
+  {
+    "id": 69,
+    "name_ar": "الحاقة",
+    "name_en": "Al-Haqqah",
+    "name_translation": "The Inevitable Reality",
+    "verses": 52,
+    "start_page": 567,
+    "revelation_type": "meccan",
+    "juz": 29
+  },
+  {
+    "id": 70,
+    "name_ar": "المعارج",
+    "name_en": "Al-Ma'arij",
+    "name_translation": "The Ascending Stairways",
+    "verses": 44,
+    "start_page": 569,
+    "revelation_type": "meccan",
+    "juz": 29
+  },
+  {
+    "id": 71,
+    "name_ar": "نوح",
+    "name_en": "Nuh",
+    "name_translation": "Noah",
+    "verses": 28,
+    "start_page": 571,
+    "revelation_type": "meccan",
+    "juz": 29
+  },
+  {
+    "id": 72,
+    "name_ar": "الجن",
+    "name_en": "Al-Jinn",
+    "name_translation": "The Jinn",
+    "verses": 28,
+    "start_page": 573,
+    "revelation_type": "meccan",
+    "juz": 29
+  },
+  {
+    "id": 73,
+    "name_ar": "المزمل",
+    "name_en": "Al-Muzzammil",
+    "name_translation": "The Enshrouded One",
+    "verses": 20,
+    "start_page": 575,
+    "revelation_type": "meccan",
+    "juz": 29
+  },
+  {
+    "id": 74,
+    "name_ar": "المدثر",
+    "name_en": "Al-Muddaththir",
+    "name_translation": "The Cloaked One",
+    "verses": 56,
+    "start_page": 576,
+    "revelation_type": "meccan",
+    "juz": 29
+  },
+  {
+    "id": 75,
+    "name_ar": "القيامة",
+    "name_en": "Al-Qiyamah",
+    "name_translation": "The Resurrection",
+    "verses": 40,
+    "start_page": 578,
+    "revelation_type": "meccan",
+    "juz": 29
+  },
+  {
+    "id": 76,
+    "name_ar": "الإنسان",
+    "name_en": "Al-Insan",
+    "name_translation": "Man",
+    "verses": 31,
+    "start_page": 580,
+    "revelation_type": "medinan",
+    "juz": 29
+  },
+  {
+    "id": 77,
+    "name_ar": "المرسلات",
+    "name_en": "Al-Mursalat",
+    "name_translation": "Those Sent Forth",
+    "verses": 50,
+    "start_page": 582,
+    "revelation_type": "meccan",
+    "juz": 29
+  },
+  {
+    "id": 78,
+    "name_ar": "النبأ",
+    "name_en": "An-Naba",
+    "name_translation": "The Great News",
+    "verses": 40,
+    "start_page": 586,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 79,
+    "name_ar": "النازعات",
+    "name_en": "An-Nazi'at",
+    "name_translation": "Those Who Pull Out",
+    "verses": 46,
+    "start_page": 587,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 80,
+    "name_ar": "عبس",
+    "name_en": "Abasa",
+    "name_translation": "He Frowned",
+    "verses": 42,
+    "start_page": 589,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 81,
+    "name_ar": "التكوير",
+    "name_en": "At-Takwir",
+    "name_translation": "The Folding Up",
+    "verses": 29,
+    "start_page": 591,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 82,
+    "name_ar": "الانفطار",
+    "name_en": "Al-Infitar",
+    "name_translation": "The Cleaving Asunder",
+    "verses": 19,
+    "start_page": 592,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 83,
+    "name_ar": "المطففين",
+    "name_en": "Al-Mutaffifin",
+    "name_translation": "Those Who Deal in Fraud",
+    "verses": 36,
+    "start_page": 593,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 84,
+    "name_ar": "الانشقاق",
+    "name_en": "Al-Inshiqaq",
+    "name_translation": "The Splitting Asunder",
+    "verses": 25,
+    "start_page": 595,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 85,
+    "name_ar": "البروج",
+    "name_en": "Al-Buruj",
+    "name_translation": "The Great Stars",
+    "verses": 22,
+    "start_page": 596,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 86,
+    "name_ar": "الطارق",
+    "name_en": "At-Tariq",
+    "name_translation": "The Night-Comer",
+    "verses": 17,
+    "start_page": 597,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 87,
+    "name_ar": "الأعلى",
+    "name_en": "Al-A'la",
+    "name_translation": "The Most High",
+    "verses": 19,
+    "start_page": 598,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 88,
+    "name_ar": "الغاشية",
+    "name_en": "Al-Ghashiyah",
+    "name_translation": "The Overwhelming",
+    "verses": 26,
+    "start_page": 599,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 89,
+    "name_ar": "الفجر",
+    "name_en": "Al-Fajr",
+    "name_translation": "The Dawn",
+    "verses": 30,
+    "start_page": 599,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 90,
+    "name_ar": "البلد",
+    "name_en": "Al-Balad",
+    "name_translation": "The City",
+    "verses": 20,
+    "start_page": 601,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 91,
+    "name_ar": "الشمس",
+    "name_en": "Ash-Shams",
+    "name_translation": "The Sun",
+    "verses": 15,
+    "start_page": 601,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 92,
+    "name_ar": "الليل",
+    "name_en": "Al-Layl",
+    "name_translation": "The Night",
+    "verses": 21,
+    "start_page": 602,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 93,
+    "name_ar": "الضحى",
+    "name_en": "Ad-Duha",
+    "name_translation": "The Morning Hours",
+    "verses": 11,
+    "start_page": 603,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 94,
+    "name_ar": "الشرح",
+    "name_en": "Ash-Sharh",
+    "name_translation": "The Relief",
+    "verses": 8,
+    "start_page": 603,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 95,
+    "name_ar": "التين",
+    "name_en": "At-Tin",
+    "name_translation": "The Fig",
+    "verses": 8,
+    "start_page": 604,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 96,
+    "name_ar": "العلق",
+    "name_en": "Al-Alaq",
+    "name_translation": "The Clot",
+    "verses": 19,
+    "start_page": 604,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 97,
+    "name_ar": "القدر",
+    "name_en": "Al-Qadr",
+    "name_translation": "The Night of Decree",
+    "verses": 5,
+    "start_page": 605,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 98,
+    "name_ar": "البينة",
+    "name_en": "Al-Bayyinah",
+    "name_translation": "The Clear Evidence",
+    "verses": 8,
+    "start_page": 605,
+    "revelation_type": "medinan",
+    "juz": 30
+  },
+  {
+    "id": 99,
+    "name_ar": "الزلزلة",
+    "name_en": "Az-Zalzalah",
+    "name_translation": "The Earthquake",
+    "verses": 8,
+    "start_page": 606,
+    "revelation_type": "medinan",
+    "juz": 30
+  },
+  {
+    "id": 100,
+    "name_ar": "العاديات",
+    "name_en": "Al-Adiyat",
+    "name_translation": "The Chargers",
+    "verses": 11,
+    "start_page": 606,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 101,
+    "name_ar": "القارعة",
+    "name_en": "Al-Qari'ah",
+    "name_translation": "The Striking Hour",
+    "verses": 11,
+    "start_page": 607,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 102,
+    "name_ar": "التكاثر",
+    "name_en": "At-Takathur",
+    "name_translation": "The Rivalry in Worldly Increase",
+    "verses": 8,
+    "start_page": 607,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 103,
+    "name_ar": "العصر",
+    "name_en": "Al-Asr",
+    "name_translation": "The Declining Day",
+    "verses": 3,
+    "start_page": 608,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 104,
+    "name_ar": "الهمزة",
+    "name_en": "Al-Humazah",
+    "name_translation": "The Slanderer",
+    "verses": 9,
+    "start_page": 608,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 105,
+    "name_ar": "الفيل",
+    "name_en": "Al-Fil",
+    "name_translation": "The Elephant",
+    "verses": 5,
+    "start_page": 608,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 106,
+    "name_ar": "قريش",
+    "name_en": "Quraysh",
+    "name_translation": "Quraysh",
+    "verses": 4,
+    "start_page": 609,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 107,
+    "name_ar": "الماعون",
+    "name_en": "Al-Ma'un",
+    "name_translation": "The Small Kindnesses",
+    "verses": 7,
+    "start_page": 609,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 108,
+    "name_ar": "الكوثر",
+    "name_en": "Al-Kawthar",
+    "name_translation": "The Abundance",
+    "verses": 3,
+    "start_page": 609,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 109,
+    "name_ar": "الكافرون",
+    "name_en": "Al-Kafirun",
+    "name_translation": "The Disbelievers",
+    "verses": 6,
+    "start_page": 609,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 110,
+    "name_ar": "النصر",
+    "name_en": "An-Nasr",
+    "name_translation": "The Divine Support",
+    "verses": 3,
+    "start_page": 610,
+    "revelation_type": "medinan",
+    "juz": 30
+  },
+  {
+    "id": 111,
+    "name_ar": "المسد",
+    "name_en": "Al-Masad",
+    "name_translation": "The Palm Fiber",
+    "verses": 5,
+    "start_page": 610,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 112,
+    "name_ar": "الإخلاص",
+    "name_en": "Al-Ikhlas",
+    "name_translation": "The Sincerity",
+    "verses": 4,
+    "start_page": 610,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 113,
+    "name_ar": "الفلق",
+    "name_en": "Al-Falaq",
+    "name_translation": "The Daybreak",
+    "verses": 5,
+    "start_page": 610,
+    "revelation_type": "meccan",
+    "juz": 30
+  },
+  {
+    "id": 114,
+    "name_ar": "الناس",
+    "name_en": "An-Nas",
+    "name_translation": "Mankind",
+    "verses": 6,
+    "start_page": 610,
+    "revelation_type": "meccan",
+    "juz": 30
+  }
+]
