@@ -3,8 +3,11 @@ import 'package:provider/provider.dart';
 import '../../../shared/services/quran_data_service.dart';
 import '../providers/reader_provider.dart';
 import '../../bookmarks/screens/bookmarks_screen.dart';
+import '../../dua/screens/dua_categories_screen.dart';
+import '../../pdf_library/screens/pdf_library_screen.dart';
 import '../../search/screens/search_screen.dart';
 import '../../settings/screens/settings_screen.dart';
+import '../../tasbeeh/screens/tasbeeh_screen.dart';
 import 'reader_screen.dart';
 
 class HomeScreen extends StatefulWidget {
@@ -45,6 +48,7 @@ class _HomeScreenState extends State<HomeScreen> {
           _SurahListTab(),
           _JuzListTab(),
           const BookmarksScreen(),
+          const PdfLibraryScreen(),
         ],
       ),
       bottomNavigationBar: NavigationBar(
@@ -73,6 +77,11 @@ class _HomeScreenState extends State<HomeScreen> {
             selectedIcon: Icon(Icons.bookmark),
             label: 'Bookmarks',
           ),
+          NavigationDestination(
+            icon: Icon(Icons.picture_as_pdf_outlined),
+            selectedIcon: Icon(Icons.picture_as_pdf),
+            label: 'Library',
+          ),
         ],
       ),
     );
@@ -86,7 +95,7 @@ class _HomeScreenState extends State<HomeScreen> {
     if (page != null && context.mounted) {
       Navigator.push(
         context,
-        MaterialPageRoute(builder: (_) => ReaderScreen(initialPage: page)),
+        MaterialPageRoute(builder: (_) => ReaderScreen(initialPage: page, trackProgress: false)),
       );
     }
   }
@@ -118,6 +127,8 @@ class _HomeTab extends StatelessWidget {
           ),
           const SizedBox(height: 24),
           _QuickAccessSection(theme: theme, lastPage: lastPage),
+          const SizedBox(height: 24),
+          _ToolsSection(theme: theme),
           const SizedBox(height: 24),
           _StatsSection(
             lastPage: lastPage,
@@ -320,7 +331,7 @@ class _QuickAccessSection extends StatelessWidget {
                 onTap: () => Navigator.push(
                   context,
                   MaterialPageRoute(
-                    builder: (_) => const ReaderScreen(initialPage: 1),
+                    builder: (_) => const ReaderScreen(initialPage: 1, trackProgress: false),
                   ),
                 ),
                 theme: theme,
@@ -334,7 +345,7 @@ class _QuickAccessSection extends StatelessWidget {
                 onTap: () => Navigator.push(
                   context,
                   MaterialPageRoute(
-                    builder: (_) => const ReaderScreen(initialPage: 440),
+                    builder: (_) => const ReaderScreen(initialPage: 440, trackProgress: false),
                   ),
                 ),
                 theme: theme,
@@ -352,7 +363,7 @@ class _QuickAccessSection extends StatelessWidget {
                 onTap: () => Navigator.push(
                   context,
                   MaterialPageRoute(
-                    builder: (_) => const ReaderScreen(initialPage: 562),
+                    builder: (_) => const ReaderScreen(initialPage: 562, trackProgress: false),
                   ),
                 ),
                 theme: theme,
@@ -366,7 +377,7 @@ class _QuickAccessSection extends StatelessWidget {
                 onTap: () => Navigator.push(
                   context,
                   MaterialPageRoute(
-                    builder: (_) => const ReaderScreen(initialPage: 531),
+                    builder: (_) => const ReaderScreen(initialPage: 531, trackProgress: false),
                   ),
                 ),
                 theme: theme,
@@ -380,7 +391,7 @@ class _QuickAccessSection extends StatelessWidget {
                 onTap: () => Navigator.push(
                   context,
                   MaterialPageRoute(
-                    builder: (_) => const ReaderScreen(initialPage: 534),
+                    builder: (_) => const ReaderScreen(initialPage: 534, trackProgress: false),
                   ),
                 ),
                 theme: theme,
@@ -424,6 +435,116 @@ class _QuickAccessCard extends StatelessWidget {
               ),
             ],
           ),
+        ),
+      ),
+    );
+  }
+}
+
+class _ToolsSection extends StatelessWidget {
+  final ThemeData theme;
+
+  const _ToolsSection({required this.theme});
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text(
+          'Tools',
+          style: TextStyle(
+            fontSize: 18,
+            fontWeight: FontWeight.bold,
+            color: theme.colorScheme.onSurface,
+          ),
+        ),
+        const SizedBox(height: 12),
+        Row(
+          children: [
+            Expanded(
+              child: _ToolCard(
+                icon: Icons.menu_book,
+                label: 'Duas &\nAdhkar',
+                color: const Color(0xFF1B5E20),
+                onTap: () => Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (_) => const DuaCategoriesScreen()),
+                ),
+                theme: theme,
+              ),
+            ),
+            const SizedBox(width: 12),
+            Expanded(
+              child: _ToolCard(
+                icon: Icons.touch_app,
+                label: 'Tasbeeh\nCounter',
+                color: const Color(0xFFD4A843),
+                onTap: () => Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (_) => const TasbeehScreen()),
+                ),
+                theme: theme,
+              ),
+            ),
+          ],
+        ),
+      ],
+    );
+  }
+}
+
+class _ToolCard extends StatelessWidget {
+  final IconData icon;
+  final String label;
+  final Color color;
+  final VoidCallback onTap;
+  final ThemeData theme;
+
+  const _ToolCard({
+    required this.icon,
+    required this.label,
+    required this.color,
+    required this.onTap,
+    required this.theme,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return GestureDetector(
+      onTap: onTap,
+      child: Container(
+        padding: const EdgeInsets.all(20),
+        decoration: BoxDecoration(
+          gradient: LinearGradient(
+            begin: Alignment.topLeft,
+            end: Alignment.bottomRight,
+            colors: [color, color.withAlpha(180)],
+          ),
+          borderRadius: BorderRadius.circular(16),
+          boxShadow: [
+            BoxShadow(
+              color: color.withAlpha(40),
+              blurRadius: 8,
+              offset: const Offset(0, 4),
+            ),
+          ],
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Icon(icon, color: Colors.white, size: 32),
+            const SizedBox(height: 12),
+            Text(
+              label,
+              style: const TextStyle(
+                color: Colors.white,
+                fontSize: 15,
+                fontWeight: FontWeight.w600,
+                height: 1.3,
+              ),
+            ),
+          ],
         ),
       ),
     );
@@ -569,7 +690,7 @@ class _SurahListTab extends StatelessWidget {
             Navigator.push(
               context,
               MaterialPageRoute(
-                builder: (_) => ReaderScreen(initialPage: surah.startPage),
+                builder: (_) => ReaderScreen(initialPage: surah.startPage, trackProgress: false),
               ),
             );
           },
@@ -624,7 +745,7 @@ class _JuzListTab extends StatelessWidget {
             Navigator.push(
               context,
               MaterialPageRoute(
-                builder: (_) => ReaderScreen(initialPage: juz.startPage),
+                builder: (_) => ReaderScreen(initialPage: juz.startPage, trackProgress: false),
               ),
             );
           },

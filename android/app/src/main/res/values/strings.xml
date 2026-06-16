@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dua_widget_description">Location-aware duas - shows relevant duas based on your proximity to Haram</string>
+    <string name="tasbeeh_widget_description">Tasbeeh counter - tap to count dhikr from your home screen</string>
+</resources>

@@ -8,7 +8,7 @@ class QuranPageWidget extends StatelessWidget {
 
   String get _assetPath {
     final paddedNumber = pageNumber.toString().padLeft(3, '0');
-    return 'assets/quran_pages/page$paddedNumber.jpg';
+    return 'assets/quran_pages/page$paddedNumber.webp';
   }
 
   @override

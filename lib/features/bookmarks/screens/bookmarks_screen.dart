@@ -89,7 +89,7 @@ class BookmarksScreen extends StatelessWidget {
                   Navigator.push(
                     context,
                     MaterialPageRoute(
-                      builder: (_) => ReaderScreen(initialPage: bookmark.page),
+                      builder: (_) => ReaderScreen(initialPage: bookmark.page, trackProgress: false),
                     ),
                   );
                 },

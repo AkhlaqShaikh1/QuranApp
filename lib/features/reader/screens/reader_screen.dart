@@ -3,13 +3,15 @@ import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 import '../providers/reader_provider.dart';
 import '../../bookmarks/providers/bookmark_provider.dart';
+import '../../../shared/services/quran_data_service.dart';
 import '../widgets/quran_page_widget.dart';
 import '../../search/screens/search_screen.dart';
 
 class ReaderScreen extends StatefulWidget {
   final int? initialPage;
+  final bool trackProgress;
 
-  const ReaderScreen({super.key, this.initialPage});
+  const ReaderScreen({super.key, this.initialPage, this.trackProgress = true});
 
   @override
   State<ReaderScreen> createState() => _ReaderScreenState();
@@ -18,13 +20,18 @@ class ReaderScreen extends StatefulWidget {
 class _ReaderScreenState extends State<ReaderScreen> {
   late PageController _pageController;
 
+  int _localPage = 1;
+
   @override
   void initState() {
     super.initState();
     final reader = context.read<ReaderProvider>();
     final startPage = widget.initialPage ?? reader.currentPage;
-    if (widget.initialPage != null) {
-      reader.setPage(startPage);
+    _localPage = startPage;
+    if (widget.trackProgress && widget.initialPage != null) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        reader.setPage(startPage);
+      });
     }
     _pageController = PageController(initialPage: startPage - 1);
   }
@@ -38,7 +45,12 @@ class _ReaderScreenState extends State<ReaderScreen> {
   void _goToPage(int page) {
     if (page >= 1 && page <= 610) {
       _pageController.jumpToPage(page - 1);
-      context.read<ReaderProvider>().setPage(page);
+      _localPage = page;
+      if (widget.trackProgress) {
+        context.read<ReaderProvider>().setPage(page);
+      } else {
+        setState(() {});
+      }
     }
   }
 
@@ -123,11 +135,12 @@ class _ReaderScreenState extends State<ReaderScreen> {
     return Scaffold(
       body: Consumer<ReaderProvider>(
         builder: (context, reader, child) {
-          if (reader.justCompletedKhatm) {
+          if (widget.trackProgress && reader.justCompletedKhatm) {
             WidgetsBinding.instance.addPostFrameCallback((_) {
               _showKhatmDialog(reader);
             });
           }
+          final displayPage = widget.trackProgress ? reader.currentPage : _localPage;
           return Stack(
             children: [
               GestureDetector(
@@ -136,15 +149,22 @@ class _ReaderScreenState extends State<ReaderScreen> {
                   controller: _pageController,
                   reverse: true,
                   itemCount: reader.totalPages,
-                  onPageChanged: (index) => reader.setPage(index + 1),
+                  onPageChanged: (index) {
+                    _localPage = index + 1;
+                    if (widget.trackProgress) {
+                      reader.setPage(index + 1);
+                    } else {
+                      setState(() {});
+                    }
+                  },
                   itemBuilder: (context, index) {
                     return QuranPageWidget(pageNumber: index + 1);
                   },
                 ),
               ),
               if (reader.showOverlay) ...[
-                _buildTopBar(reader),
-                _buildBottomBar(reader),
+                _buildTopBar(reader, displayPage),
+                _buildBottomBar(reader, displayPage),
               ],
             ],
           );
@@ -153,9 +173,10 @@ class _ReaderScreenState extends State<ReaderScreen> {
     );
   }
 
-  Widget _buildTopBar(ReaderProvider reader) {
-    final surah = reader.currentSurah;
-    final juz = reader.currentJuz;
+  Widget _buildTopBar(ReaderProvider reader, int displayPage) {
+    final quranData = context.read<QuranDataService>();
+    final surah = quranData.getSurahForPage(displayPage);
+    final juz = quranData.getJuzForPage(displayPage);
     final isDark = Theme.of(context).brightness == Brightness.dark;
 
     return Positioned(
@@ -210,7 +231,7 @@ class _ReaderScreenState extends State<ReaderScreen> {
                 ),
                 Consumer<BookmarkProvider>(
                   builder: (context, bookmarkProvider, _) {
-                    final isBookmarked = bookmarkProvider.isPageBookmarked(reader.currentPage);
+                    final isBookmarked = bookmarkProvider.isPageBookmarked(displayPage);
                     return IconButton(
                       icon: Icon(
                         isBookmarked ? Icons.bookmark : Icons.bookmark_border,
@@ -218,7 +239,7 @@ class _ReaderScreenState extends State<ReaderScreen> {
                       ),
                       onPressed: () {
                         bookmarkProvider.toggleBookmark(
-                          reader.currentPage,
+                          displayPage,
                           surahName: surah?.nameEn,
                         );
                       },
@@ -243,7 +264,7 @@ class _ReaderScreenState extends State<ReaderScreen> {
     );
   }
 
-  Widget _buildBottomBar(ReaderProvider reader) {
+  Widget _buildBottomBar(ReaderProvider reader, int displayPage) {
     final isDark = Theme.of(context).brightness == Brightness.dark;
 
     return Positioned(
@@ -268,7 +289,7 @@ class _ReaderScreenState extends State<ReaderScreen> {
             child: Row(
               children: [
                 Text(
-                  '${reader.currentPage}',
+                  '$displayPage',
                   style: const TextStyle(
                     color: Colors.white,
                     fontSize: 16,
@@ -288,7 +309,7 @@ class _ReaderScreenState extends State<ReaderScreen> {
                     child: Directionality(
                       textDirection: TextDirection.rtl,
                       child: Slider(
-                        value: reader.currentPage.toDouble(),
+                        value: displayPage.toDouble(),
                         min: 1,
                         max: reader.totalPages.toDouble(),
                         onChanged: (value) => _goToPage(value.round()),
